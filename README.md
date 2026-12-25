@@ -1,2 +1,2 @@
-# turtle-tuner-privacy
-Privacy policy for the Turtle Tuner app
+# toucan-tuner-privacy
+Privacy policy for the Toucan Tuner app
